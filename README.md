@@ -2,6 +2,8 @@
 
 Real-time AI code review for agentic coding sessions. Watches your file system as an AI agent writes code and flags issues before they get committed.
 
+*This is a portfolio project built to demonstrate Python CLI tooling, real-time systems, static analysis, LLM integration, and WebSocket-driven dashboards.*
+
 ## How It Works
 
 Guardrail monitors a directory for file changes, extracts git diffs, and runs each change through two analysis layers:
