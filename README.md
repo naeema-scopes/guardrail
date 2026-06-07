@@ -6,8 +6,8 @@ Real-time AI code review for agentic coding sessions. Watches your file system a
 
 Guardrail monitors a directory for file changes, extracts git diffs, and runs each change through two analysis layers:
 
-1. **Static rules** — regex and AST-based checks for hardcoded secrets, anti-patterns, debug statements, SQL injection, and security vulnerabilities
-2. **LLM review** — sends diffs to an LLM (Anthropic or OpenAI) for deeper analysis of architecture concerns, logic bugs, and redundancies
+1. **Static rules**  - regex and AST-based checks for hardcoded secrets, anti-patterns, debug statements, SQL injection, and security vulnerabilities
+2. **LLM review**  - sends diffs to an LLM (Anthropic or OpenAI) for deeper analysis of architecture concerns, logic bugs, and redundancies
 
 Results stream to a web dashboard via WebSocket, or print directly in your terminal.
 
@@ -49,7 +49,7 @@ pip install -e .
 
 ## Usage
 
-### Basic — watch a directory
+### Basic  - watch a directory
 
 ```bash
 guardrail watch ./my-project
