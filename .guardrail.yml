@@ -1,0 +1,20 @@
+# Guardrail per-project configuration
+# Place this file in your project root
+
+watched_extensions:
+  - .py
+  - .js
+  - .ts
+  - .jsx
+  - .tsx
+
+ignored_paths:
+  - node_modules/
+  - .venv/
+  - __pycache__/
+  - .git/
+  - dist/
+  - build/
+
+# severity_overrides:
+#   todo_fixme: info  # Downgrade TODO/FIXME from warning to info
